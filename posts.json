@@ -1,0 +1,24 @@
+[
+  {
+    "title": "The Developer's Rights in an Agile Team",
+    "link": "developers-rights.html",
+    "category": "LEADERSHIP",
+    "date": "December 2025",
+    "time": "8 min"
+  },
+  {
+    "title": "What 1,500 minutes of Mentoring This Year taught me about the future of engineering",
+    "link": "1500-minutes.html",
+    "category": "MENTORSHIP",
+    "date": "November 2025",
+    "time": "7 min"
+  },
+  {
+    "title": "Passkey: The Next Generation of Mobile User Authentication",
+    "link": "mobile-passkey-overview.html",
+    "category": "SECURITY",
+    "date": "November 2025",
+    "time": "10 min"
+  }
+]
+
