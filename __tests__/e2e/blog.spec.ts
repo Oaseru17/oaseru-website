@@ -1,9 +1,12 @@
 import { test, expect } from '@playwright/test';
+import blogs from '../../data/blogs.json';
+
+const publishedCount = blogs.filter((p) => p.published).length;
 
 test.describe('Blog', () => {
   test('blog listing shows all published posts', async ({ page }) => {
     await page.goto('/blog');
-    await expect(page.locator('article')).toHaveCount(3);
+    await expect(page.locator('article')).toHaveCount(publishedCount);
   });
 
   test('tag filtering works', async ({ page }) => {

@@ -26,7 +26,7 @@ test.describe('Navigation', () => {
     await page.goto('/');
     await page.click('nav >> text=Tools');
     await expect(page).toHaveURL('/tools');
-    await expect(page.getByRole('heading', { name: 'Agentic Audit Tools' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Audit Your Agentic Skills' })).toBeVisible();
   });
 
   test('codable page accessible via direct URL (not in nav)', async ({ page }) => {
