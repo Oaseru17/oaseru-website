@@ -10,6 +10,176 @@ interface BlogContent {
 }
 
 const blogContent: Record<string, BlogContent> = {
+  'state-of-edge-ai-on-mobile': {
+    emoji: '📱',
+    toc: [
+      { id: 'shipping', label: "What's Shipping" },
+      { id: 'edge-vs-cloud', label: 'Edge vs Cloud' },
+      { id: 'use-cases', label: 'What We Use It For' },
+      { id: 'why-now', label: 'Why Now' },
+      { id: 'mac-minis', label: 'The Mac Mini Run' },
+      { id: 'cloud-bill', label: 'The Cloud Bill' },
+      { id: 'become', label: 'What It Could Become' },
+      { id: 'next', label: 'Coming Next' },
+    ],
+    html: `
+<div class="highlight">
+<p>"I have always seen mobile devices as the closest man has come to truly integrating technology into his way of life."</p>
+</div>
+
+<p>That conviction has shaped everything I think about technology. We sleep with our phones, navigate by them, photograph our lives through them, pay with them, find each other through them. No other piece of computing has burrowed this deep into human routine. And now, quietly, that same device is becoming intelligent on its own terms. Edge AI on mobile is no longer a research demo. In May 2026, with Apple about to take the WWDC stage and Google just back from I/O, roughly two billion phones around the world ship with a usable on-device language model. Apple Foundation Models on iOS 26. Gemini Nano on Android. Open-weights models from Hugging Face running through PocketPal and Off Grid for anyone who wants to bring their own. This is the introductory post in a series, a working overview of where mobile edge AI actually is, what people are doing with it, and where this is heading.</p>
+
+<h2 id="shipping">What's actually shipping</h2>
+<p>Apple's Foundation Models framework shipped with iOS 26 in September 2025: a roughly 3-billion-parameter language model, 2-bit quantisation-aware training, KV-cache sharing across blocks, exposed to developers through Swift. Same model that powers Apple Intelligence: Writing Tools, notification summaries, live translation across 13 languages, Genmoji.</p>
+<p>On Android, Google's Gemini Nano v3 is the equivalent, currently shipping on Pixel 10 and Galaxy S26. Nano 4, built on the new open-weights Gemma 4 family, entered AICore Developer Preview in April 2026 with up to 4× faster performance and 60% better battery efficiency than its predecessor. Samsung Galaxy AI layers proactive features on top. Qualcomm calls the Snapdragon 8 Elite Gen 5 the first "agentic NPU." MediaTek's Dimensity 9500 became the first mobile silicon to support BitNet 1.58-bit quantisation in hardware.</p>
+<p>Underneath all of this sits a quietly powerful third layer: open-weights models from Hugging Face running locally through free apps like PocketPal AI, Off Grid, and Google AI Edge Gallery. Gemma 3 4B, Qwen3 4B, Phi-4-mini, SmolLM3, Llama 3.2. Any of them downloadable in GGUF format and running at 15-25 tokens per second on flagship hardware. The gap between Apple's polished first-party framework and a free open-source app loading a Hugging Face model is smaller than the marketing suggests.</p>
+
+<h2 id="edge-vs-cloud">Edge vs cloud: where the line is now</h2>
+<p>Cloud AI made the last decade. It still wins for anything that needs frontier reasoning, broad world knowledge, or long multi-turn conversations. GPT-5.5, Claude Opus 4.7, Gemini 3 live in data centres for a reason. But on a defined set of tasks, the trade-off has flipped. Edge AI now wins on latency (under 20ms to first token vs 200-500ms cloud round-trip), on privacy (data never leaves the device), on cost (zero per-query inference for the developer, zero rate limits for the user), and on availability (works on aeroplanes, in tunnels, in countries where your cloud provider is blocked).</p>
+<p>The honest framing isn't "cloud vs edge." It's a routing decision per request. Apple's Private Cloud Compute and Google's Gemini Pro fallback both exist because the right architecture is hybrid: keep on-device by default, escalate to the cloud only when the local model genuinely can't do the job. The apps that win the next two years will be the ones that make that routing decision invisibly well.</p>
+
+<h2 id="use-cases">What we're actually using it for</h2>
+<p>Strip away the announcements and shipped use cases fall into seven patterns:</p>
+<ul>
+<li><strong>Summarise.</strong> Notifications, emails, voice memos, screenshots, articles.</li>
+<li><strong>Translate.</strong> Text, phone calls, in-person conversations, live captions.</li>
+<li><strong>Rewrite and proofread.</strong> Writing Tools, Magic Compose, smart reply.</li>
+<li><strong>Extract and classify.</strong> Mail categorisation, screenshot indexing, photo tagging.</li>
+<li><strong>Transcribe.</strong> Voice memos, calls, meetings.</li>
+<li><strong>Suggest.</strong> Smart replies, todo parsing, journal prompts.</li>
+<li><strong>Generate images.</strong> Genmoji, Magic Editor, on-device Stable Diffusion.</li>
+</ul>
+<p>What's not on the list: nobody ships a general-purpose chatbot on-device. That's the negative space that defines the category. On-device models are engines for focused tasks. Apple is explicit in its developer documentation: don't use Foundation Models for code generation, math, or factual Q&A. The shipping pattern matches the model size.</p>
+
+<h2 id="why-now">Why this is happening now</h2>
+<p>Five forces are pushing the industry edgeward simultaneously.</p>
+<ul>
+<li><strong>Latency.</strong> Cloud round-trips add 200-500ms before the first token; on-device generates in under 20ms. For AR, real-time translation, voice assistants, that's the difference between magical and broken.</li>
+<li><strong>Privacy.</strong> Data that never leaves the device cannot be breached, logged, or subpoenaed. For health, finance, and personal content this is now a regulatory requirement in much of Europe.</li>
+<li><strong>Cost.</strong> Cloud inference at consumer scale destroys margins on free-tier features. On-device shifts that cost to hardware the user already owns.</li>
+<li><strong>Availability.</strong> Offline-by-default is a feature, not a degradation. Aeroplane mode no longer means dumb mode.</li>
+<li><strong>True personalisation.</strong> A cloud model is the same instance for every user on Earth. The personalisation it offers is a workaround: a long prompt, a context window, a RAG index over your data, all reconstructed every session. An on-device model can actually become yours. It can absorb your preferences, writing style, and domain vocabulary into its weights, through LoRA adapters today and full test-time training tomorrow, with none of that data ever leaving the device. Personalisation in the cloud is a feature. Personalisation on the edge is a property of the model itself.</li>
+</ul>
+
+<h2 id="mac-minis">It's not just phones. There's a run on Mac minis</h2>
+<p>If you want a single concrete signal of where edge AI is heading, watch what's happening to the Mac mini. In February 2026, a surge in the local AI assistant OpenClaw triggered an actual supply shortage of M4 Mac minis. Tech outlets called the device "the hardware of choice for the decentralised AI movement." A $600 box, drawing 30-40 watts, sitting silently on a shelf, running a 24/7 personal AI agent. Always on. No subscription. No cloud round-trip.</p>
+<p>The numbers behind the run make sense. A four-node M4 Pro cluster costs $6,000 in hardware and $15 a month in electricity. It runs Llama 3.1 70B and Qwen2.5 locally, replacing roughly $500 a month of cloud inference for a small agency. A single M4 Pro with 48GB unified memory at around $2,000 is what the community has converged on as the "sweet spot" for serious local LLM work. Apple's unified memory architecture turns out to be unusually well-suited to language models, because LLM inference is memory-bandwidth bound and unified memory eliminates the VRAM bottleneck that cripples consumer GPUs at the same price point.</p>
+<p>Phones are the most intimate edge device. Macs are the most powerful edge device individuals own outright. The same shift is showing up on both.</p>
+
+<h2 id="cloud-bill">And the cloud bill is real</h2>
+<p>Cloud AI feels free at the $20 tier, until you tally what most active users are actually paying. ChatGPT Plus: $20/month. Claude Pro: $20/month. Google AI Pro: $19.99/month. The standard tier has converged at exactly $20 across providers. Power users are running two or three of these in parallel. The $1,320-a-year stack is a real and common pattern in 2026. Above that, OpenAI's Pro tier is $200/month, Claude Max sits at $100-$200/month, Google AI Ultra at $99.99-$200/month. These are not enterprise prices. These are individual humans paying them.</p>
+<p>And the prices you see are heavily subsidised. Frontier cloud AI in 2026 is a money-losing business across the industry. OpenAI, Anthropic, and Google are all running at substantial losses, funded by venture capital and strategic investment rather than unit economics. Reporting in early 2026 around Anthropic's Claude Code Max plan made the dynamic concrete: a viral Forbes piece claimed each heavy user could consume up to $5,000 of compute against a $200 subscription. The debunk, led by Martin Alderson and widely circulated, sharpened rather than softened the picture: that $5,000 figure conflated retail API pricing with actual inference cost, and comparable open-weight models on OpenRouter run at roughly one-tenth of frontier API rates while remaining profitable. So the true cost was closer to ~$500 per heavy user, a ~$300/month loss on the extreme tail. The honest version of the story isn't that any single provider is uniquely losing money. It's that the entire frontier API category prices at roughly 10× actual inference cost, while burning cash on training and research above that.</p>
+<p>What the markup means for anyone building on top: you pay it. Cursor, the AI coding tool, pays retail API rates for every token its users burn. For heavy users, $5,000/month is a plausible real number. Which is why Cursor is now openly building its own Composer model family on open-source DeepSeek, Kimi, and Qwen. The economics of building consumer AI features on top of someone else's API are punishing once you cross a certain scale, and the response, for serious builders, is to move off the API and onto models you control. That is, in part, what edge AI is.</p>
+<p>A consumer-facing AI feature with 50,000 active users sending a few queries a day is a five-figure monthly cloud bill before you've shipped a single piece of revenue. Those bills exist against subsidised provider prices. When the subsidies stop, the bills get worse. On-device inference doesn't get worse; it stays at zero. That's not a small structural advantage. It's the difference between a feature you can give everyone and a feature you have to gate.</p>
+<div class="highlight">
+<p>Qualcomm CEO Cristiano Amon, at Davos this year: "whoever has presence on the edge is going to win. The edge is where the humans are."</p>
+</div>
+
+<h2 id="become">What this could become</h2>
+<p>Look at what cloud AI did to work in the last three years. Drafting, summarising, translating, coding, research, customer support. Every knowledge-work category has been quietly restructured. Whole job descriptions look different now. Whole tools have been replaced by a chat window and a model behind it.</p>
+<p>Now imagine that same disruption happening on a device that's already on your person sixteen hours a day. Models powerful enough to draft, plan, summarise, and reason without ever leaving your phone. No round-trip. No bill. No privacy negotiation. And, this is the part most people miss, an open layer between apps that lets them all talk to the same local model with shared context.</p>
+<p>Today every app on your phone is an island. Your messages app doesn't know what your calendar knows. Your calendar doesn't know what your notes app knows. Your fitness app doesn't know about the meeting you just scheduled that conflicts with your run. The model on the device has every reason to know all of it. It's on the same hardware, with the user's permission, behind the same privacy boundary. What it needs is an interoperability layer: a standard way for apps to expose context and tools to the local model, the way MCP exposes tools to cloud models today. When that layer arrives, the phone stops being a launcher for thirty disconnected apps and starts behaving like a single intelligent surface that knows you, holds your context, and acts across applications on your behalf. Privately, locally, instantly.</p>
+<p>That's the trajectory worth paying attention to. Not bigger models in bigger data centres. Smaller, faster, more personal intelligence on the device you already trust with the rest of your life.</p>
+<p>The next wave of intelligence will be unlocked by truly edge-driven smartphones. When AI becomes a layer that apps sit on, share data with on-device, and that personalises and trains for you, by you.</p>
+
+<h2 id="next">What's coming next in this series</h2>
+<p>This post is the orientation. The next piece goes into the engineering reality: why memory bandwidth (not compute) is the real bottleneck on phones, what edge AI actually costs in battery, heat, and accuracy, and what to build first as a developer. By the end of the series we'll be designing apps that assume the cloud is optional.</p>
+<div class="highlight">
+<p><strong>Next in the series:</strong> <a href="/blog/edge-ai-on-mobile-trade-offs">Edge AI on Mobile: The Honest Trade-offs</a> — what on-device AI really costs in battery, heat, and accuracy.</p>
+</div>
+`,
+  },
+  'edge-ai-on-mobile-trade-offs': {
+    emoji: '🔋',
+    toc: [
+      { id: 'hardware', label: 'The Hardware Reality' },
+      { id: 'costs', label: 'The Three Costs' },
+      { id: 'silicon', label: 'Next-Gen Silicon' },
+      { id: 'build', label: 'What to Build Monday' },
+      { id: 'reading', label: 'Further Reading' },
+    ],
+    html: `
+<div class="highlight">
+<p>Part 2 of the Edge AI on iOS series. Start with Part 1: <a href="/blog/state-of-edge-ai-on-mobile">The State of Edge AI on Mobile Devices</a>.</p>
+</div>
+
+<p><em>What it actually costs in battery, heat, and accuracy.</em></p>
+
+<p>The single most-misunderstood truth in mobile AI is that the bottleneck isn't compute. It's memory bandwidth. Flagship phones in 2026 ship neural processors in the ~100 TOPS class, comparable to a 2017 data-centre GPU. What they don't have is the 2-3 TB/s memory bandwidth a real GPU enjoys. Your phone, whether it's an iPhone 17 Pro, a Galaxy S26 Ultra, or a Pixel 10, has 50-90 GB/s. A 30-50× gap. This single constraint shapes everything else about edge AI on mobile.</p>
+
+<h2 id="hardware">The hardware reality</h2>
+<div class="highlight">
+<p>As Meta's Vikas Chandra put it in his 2026 State of the Union on on-device LLMs: "decode is memory-bound; you load the entire model weights for each token generated, so the compute units sit idle waiting for memory."</p>
+</div>
+<p>This is why 4-bit quantisation gives you 4× the throughput, not just 4× the storage savings. It's why 2-bit and 1.58-bit are now competitive. And it's why small, specialised, quantised models often beat bigger, more capable ones on the same phone. The smaller one finishes.</p>
+
+<h3 id="silicon-table">Flagship mobile silicon, mid-2026</h3>
+<table>
+<thead>
+<tr><th>Chip</th><th>Process</th><th>NPU peak</th><th>On-device claim</th></tr>
+</thead>
+<tbody>
+<tr><td>Apple A19 Pro (iPhone 17 Pro)</td><td>TSMC N3P</td><td>16-core Neural Engine + GPU Neural Accelerators</td><td>MacBook-level AI performance; native mxfp4</td></tr>
+<tr><td>Snapdragon 8 Elite Gen 5</td><td>TSMC N3P</td><td>Hexagon NPU, ~80-100 TOPS, +37% gen-on-gen</td><td>First agentic NPU; up to 220 tok/s referenced</td></tr>
+<tr><td>MediaTek Dimensity 9500</td><td>TSMC N3P</td><td>NPU 990, BitNet 1.58-bit, compute-in-memory</td><td>128K context; on-device 4K image generation</td></tr>
+<tr><td>Google Tensor G5 (Pixel 10)</td><td>TSMC 3nm</td><td>4th-gen TPU, +60% vs G4</td><td>Hosts Matryoshka-nested Gemini Nano (2B in 4B)</td></tr>
+<tr><td>Samsung Exynos 2600</td><td>Samsung 2nm GAA</td><td>32,768 MACs, +113% NPU vs Exynos 2500</td><td>First commercial 2nm mobile SoC; native ExecuTorch</td></tr>
+</tbody>
+</table>
+
+<h2 id="costs">The three costs</h2>
+<p>On-device AI trades three currencies that don't exist in the cloud version of the same question: watts, degrees, and benchmark points. Skipping these costs is the giveaway that someone hasn't actually shipped with the tech.</p>
+
+<h3 id="battery">Battery</h3>
+<p>Apple's own numbers say enabling Apple Intelligence on the iPhone 16 series adds 0.4-0.9% to daily drain. Almost imperceptible, because the Foundation Model only spins up reactively. But measure sustained inference and the picture changes. Greenspector's independent September 2025 benchmarks found that continuous local LLM inference drains a phone battery 12-15× faster than idle. Gaming-level power draw, not browsing-level. The bright spot is the new generation of tiny specialised models: Google's Gemma 3 270M, INT4-quantised, handled 25 conversations on 0.75% of battery on a Pixel 9 Pro. Three orders of magnitude cheaper than running a 7B model.</p>
+
+<h3 id="heat">Heat</h3>
+<p>A peer-reviewed 2026 study measuring sustained-load LLM inference on flagship phones reported that the iPhone 16 Pro loses nearly half its throughput within two iterations of back-to-back generation, and the Galaxy S24 Ultra hits a hard OS-enforced GPU frequency floor that terminates inference entirely. Published tokens-per-second benchmarks are almost always cold-start figures. The number you actually experience after the third or fourth long generation can be 40-60% lower on flagships and an order of magnitude lower on mid-range phones. Phones have terrible heat dissipation by physics.</p>
+
+<h3 id="accuracy">Accuracy</h3>
+<p>A top-tier on-device model in May 2026 (Apple's Foundation Models 3B, Gemma 3 4B, Qwen3 4B, Phi-4-mini) performs roughly at the level of GPT-3.5 Turbo from late 2023 on standard benchmarks. Useful for bounded tasks. Not GPT-5.5. Failure modes that show up in practice: weak world knowledge, brittle multi-step reasoning, noisy long-context retrieval, and tool-use that maxes out at single-tool calls. Apple's own developer guidance is the most honest line in the category: don't use Foundation Models for code, math, or factual Q&A. Match the model to the task. Route to the cloud when you can't.</p>
+
+<h3 id="cost-summary">Cost summary</h3>
+<table>
+<thead>
+<tr><th>Cost</th><th>Magnitude in real terms</th><th>Mitigation</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Battery</strong></td><td>12-15× faster drain under sustained inference; ~0.5% daily drain in triggered-only use</td><td>Smaller models, bursty inference, caching</td></tr>
+<tr><td><strong>Heat</strong></td><td>iPhone 16 Pro loses ~50% throughput by 2nd sustained iteration; S24 Ultra can throttle to zero</td><td>Benchmark warm, prefer NPU, pause-and-resume</td></tr>
+<tr><td><strong>Accuracy</strong></td><td>GPT-3.5-era benchmark quality; fails on world knowledge, multi-step reasoning, complex tool use</td><td>Match model to task, constrain output, hybrid fallback</td></tr>
+</tbody>
+</table>
+
+<h2 id="silicon">What the next silicon generation is rumoured to change</h2>
+<p>WWDC 2026 lands in two weeks; Apple's September event is still four months out. But the chip leaks have been remarkably consistent across multiple analysts, and the direction they point is exactly the one this post predicts. If the rumours hold, the next generation of mobile silicon is being engineered for the bandwidth problem, not the compute problem.</p>
+<p>The A20 Pro, expected in the iPhone 18 Pro and the rumoured foldable iPhone in September 2026, is reported to move to TSMC's 2nm (N2) process, with roughly 15% better performance and 30% better efficiency over the A19 Pro. The detail that matters most for edge AI is packaging. According to GF Securities analyst Jeff Pu, the A20 Pro will use TSMC's Wafer-Level Multi-Chip Module (WMCM) technology, which integrates RAM directly onto the same wafer as the CPU, GPU, and Neural Engine, before the chips are even cut. The processor and memory sit in closer physical proximity than ever before. Memory bandwidth goes up. Latency goes down. The Neural Engine waits less for memory. This is the single most important rumoured change for on-device AI in 2026, because it directly attacks the bottleneck this post is built around.</p>
+<p>On the Android side, Qualcomm's Snapdragon 8 Elite Gen 6 (expected at Snapdragon Summit, September 2026) is reportedly splitting into a standard and Pro variant. Both are expected on TSMC's 2nm process with a new 2+3+3 CPU layout. The Pro adds LPDDR6 memory support (vs LPDDR5X on the standard) and an Adreno 850 GPU. The current Elite Gen 5 already claims 220 tokens per second of on-device LLM throughput; Gen 6 is expected to push that further with more efficient NPU silicon, though Qualcomm has been quieter than Apple on the AI-specific gains.</p>
+<p>Three patterns are worth noticing across these leaks. First, every flagship vendor is on 2nm in 2026; the process node race has converged. Second, the actual differentiator is now packaging and memory architecture (WMCM for Apple, LPDDR6 for Qualcomm's Pro), not transistor count. Third, none of the leaked specs mention dramatic increases in raw TOPS. The industry has internalised what Chandra wrote in January: TOPS isn't the bottleneck. The race is now for memory bandwidth, thermal headroom, and efficient packaging. Which means if you're designing apps for late-2026 and 2027 phones, you should assume the bandwidth gap to data-centre GPUs narrows meaningfully (though it doesn't close), and the sustainable token-per-second number on a flagship phone goes up by maybe 1.5-2× rather than 10×.</p>
+<p>Worth flagging: all of this is leak-grade, not announcement-grade. The next two months will clarify a lot, starting with WWDC.</p>
+
+<h2 id="build">What to build on Monday</h2>
+<p>Three patterns are worth building today. First, on-device structured extraction: turn freeform user text into typed records using Apple's @Generable on iOS or Gemini Nano's structured output on Android. Second, hybrid routing: use the cloud only when the task genuinely needs it. Third, treat LoRA adapters as your long-term personalisation play; that's where the next two years of differentiation lives.</p>
+<div class="highlight">
+<p>If you take one practical action from this post, make it this: install PocketPal AI, download Gemma 3 4B Q4 from Hugging Face, and try it offline for a day. You'll feel the shift this series is about.</p>
+</div>
+<p>WWDC 2026 lands in just under two weeks. Apple will almost certainly announce something material. But the thesis underneath these two posts is older and stronger than any keynote: memory bandwidth, small models, hybrid architectures, privacy as construction rather than promise. Those don't shift in a year. Next post in the series: hands-on with Apple's Foundation Models framework, end to end.</p>
+
+<h2 id="reading">Further reading</h2>
+<p>If this post is your starting point, these are the six pieces that go deeper. Each one repays the time.</p>
+<ul>
+<li><strong>Vikas Chandra &amp; Raghuraman Krishnamoorthi — On-Device LLMs: State of the Union, 2026</strong> (Meta AI Research, January 2026). The definitive technical reference. Memory bandwidth as the real bottleneck, the full quantisation Pareto, why MoE is hard on phones.</li>
+<li><strong>Martin Alderson — No, it doesn't cost Anthropic $5k per Claude Code user</strong> (March 2026). The clearest dissection of frontier API economics on the public internet. Where the 10× markup comes from and why builders are walking away.</li>
+<li><strong>Apple Machine Learning Research — Apple Intelligence Foundation Language Models Tech Report 2025</strong> (July 2025, <a href="https://arxiv.org/abs/2507.13575" target="_blank" rel="noopener">arXiv:2507.13575</a>). The architecture paper for the model now shipping on hundreds of millions of devices. KV-cache sharing, 2-bit QAT, the two-block design.</li>
+<li><strong>Simon Willison's local-llms archive</strong> (<a href="https://simonwillison.net/tags/local-llms" target="_blank" rel="noopener">simonwillison.net/tags/local-llms</a>). The most consistent practitioner voice on running models locally. Run-it-yourself energy, year after year.</li>
+<li><strong>Greenspector — What is the environmental impact of local AI on our smartphones?</strong> (September 2025). The independent battery benchmarks that ground the 12-15× drain figure. Real measurements on real phones.</li>
+<li><strong>Anna Tong — Cursor Goes to War for AI Coding Dominance</strong> (Forbes, March 2026). The original article that triggered the $5,000 debate. Context for why Cursor is building its own model family.</li>
+</ul>
+<div class="highlight">
+<p>And if you want the single shortest case for edge AI, the closing line of Chandra's piece does it in fifteen words: "Phones didn't become GPUs. The field learned to treat memory bandwidth, not compute, as the binding constraint."</p>
+</div>
+`,
+  },
   'developers-rights': {
     emoji: '\u2696\uFE0F',
     toc: [

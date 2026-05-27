@@ -1,5 +1,27 @@
 [
   {
+    "slug": "state-of-edge-ai-on-mobile",
+    "title": "The State of Edge AI on Mobile Devices",
+    "description": "Part 1 of the Edge AI on iOS series. Roughly two billion phones now ship with a usable on-device language model. A working overview of what is actually shipping, what people build with it, and where on-device intelligence is heading.",
+    "category": "AI",
+    "date": "May 2026",
+    "datetime": "2026-05-27",
+    "time": "10 min",
+    "number": "018",
+    "published": true
+  },
+  {
+    "slug": "edge-ai-on-mobile-trade-offs",
+    "title": "Edge AI on Mobile: The Honest Trade-offs",
+    "description": "Part 2 of the Edge AI on iOS series. The bottleneck is not compute, it is memory bandwidth. What on-device AI actually costs in battery, heat, and accuracy, what the next silicon generation changes, and what to build now.",
+    "category": "AI",
+    "date": "May 2026",
+    "datetime": "2026-05-27",
+    "time": "9 min",
+    "number": "019",
+    "published": true
+  },
+  {
     "slug": "agentic-skill-auditor",
     "title": "Agentic Skill Auditor: Find Out Exactly Where You Stand",
     "description": "An open-source AI agent skill that scans your machine and project for agentic engineering maturity. 9 categories, 0-900 points, 10 levels. Download it and audit yourself.",
