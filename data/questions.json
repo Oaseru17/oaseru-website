@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "category": "Context Setup",
+    "weight": 1.5,
+    "question": "How do you give AI context about your project?",
+    "options": [
+      { "text": "I don't. I just type prompts and hope for the best", "score": 0 },
+      { "text": "I paste relevant code snippets into the chat", "score": 50 },
+      { "text": "I maintain a rules/context file (CLAUDE.md, .cursorrules, copilot-instructions, etc.) with stack, conventions, and project rules", "score": 100 }
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Tool Connections (MCP)",
+    "weight": 1.0,
+    "question": "How many MCP servers (or tool connections) do you have configured for your AI?",
+    "options": [
+      { "text": "None. I don't know what MCP is", "score": 0 },
+      { "text": "1-2 basic ones (filesystem, GitHub)", "score": 50 },
+      { "text": "3+ including custom tools I built or configured", "score": 100 }
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Skills & Commands",
+    "weight": 1.0,
+    "question": "Do you use custom skills or slash commands with your AI coding tool?",
+    "options": [
+      { "text": "No, I just use the default chat interface", "score": 0 },
+      { "text": "I use a few built-in commands", "score": 50 },
+      { "text": "I've created custom skills/commands that encode my workflows", "score": 100 }
+    ]
+  },
+  {
+    "id": 4,
+    "category": "Memory & Compounding",
+    "weight": 1.0,
+    "question": "Does your AI retain and build on knowledge across sessions?",
+    "options": [
+      { "text": "No, every conversation starts from scratch", "score": 0 },
+      { "text": "It has basic conversation history", "score": 50 },
+      { "text": "I have persistent memory files that compound learnings over time", "score": 100 }
+    ]
+  },
+  {
+    "id": 5,
+    "category": "Feedback Loops & Hooks",
+    "weight": 1.5,
+    "question": "Do you use hooks (pre/post task, approval gates) in your AI workflow?",
+    "options": [
+      { "text": "I've never heard of hooks in this context", "score": 0 },
+      { "text": "I know about them but haven't set any up", "score": 50 },
+      { "text": "I have active hooks that enforce quality gates and review steps", "score": 100 }
+    ]
+  },
+  {
+    "id": 6,
+    "category": "Pipeline / Headless",
+    "weight": 1.0,
+    "question": "Do you run AI agents in CI/CD or headless (non-interactive) pipelines?",
+    "options": [
+      { "text": "No, I only use AI interactively", "score": 0 },
+      { "text": "I've thought about it or done a simple experiment", "score": 50 },
+      { "text": "Yes, I have automated pipelines where agents run without human input", "score": 100 }
+    ]
+  },
+  {
+    "id": 7,
+    "category": "Multi-Agent / Multi-Model",
+    "weight": 1.0,
+    "question": "Do you use multiple AI models or agents for different tasks?",
+    "options": [
+      { "text": "I use one model for everything", "score": 0 },
+      { "text": "I switch between different models depending on the task", "score": 50 },
+      { "text": "I have an orchestrated system where specialized agents handle different domains", "score": 100 }
+    ]
+  },
+  {
+    "id": 8,
+    "category": "Background / Always-On",
+    "weight": 0.5,
+    "question": "Do you have AI agents running in the background or on schedules?",
+    "options": [
+      { "text": "No, I only use AI when I actively open it", "score": 0 },
+      { "text": "Occasionally. I've run a few background tasks", "score": 50 },
+      { "text": "Yes, I have always-on agents monitoring, reviewing, or acting autonomously", "score": 100 }
+    ]
+  },
+  {
+    "id": 9,
+    "category": "Orchestration / Swarm",
+    "weight": 0.5,
+    "question": "How do you coordinate multiple AI agents?",
+    "options": [
+      { "text": "I don't. I use one agent at a time", "score": 0 },
+      { "text": "I manually coordinate between different tools or agents", "score": 50 },
+      { "text": "I have automated orchestration that routes tasks to the right agents", "score": 100 }
+    ]
+  },
+  {
+    "id": 10,
+    "category": "Self-Assessment",
+    "weight": 1.0,
+    "question": "How would you describe your overall AI engineering maturity?",
+    "options": [
+      { "text": "Just exploring, I use AI for simple questions and code suggestions", "score": 0 },
+      { "text": "Productive daily user, AI is part of my regular workflow", "score": 50 },
+      { "text": "Can't work without it, my agent system is deeply integrated into everything I build", "score": 100 }
+    ]
+  }
+]

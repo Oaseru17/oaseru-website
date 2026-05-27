@@ -1,0 +1,142 @@
+[
+  {
+    "level": 0,
+    "name": "Unaware",
+    "minScore": 0,
+    "maxScore": 99,
+    "oneLiner": "You haven't started using AI in your engineering workflow",
+    "description": "You're either not using AI tools at all or have only tried them briefly. There's a massive opportunity ahead.",
+    "nextSteps": [
+      "Try an AI coding tool (Cursor, Claude Code, GitHub Copilot, GPT) for your next task",
+      "Ask AI to explain a piece of code you're working on",
+      "Use AI to write your first unit test",
+      "Explore what 'agentic coding' means. It's more than autocomplete"
+    ]
+  },
+  {
+    "level": 1,
+    "name": "Curious",
+    "minScore": 100,
+    "maxScore": 199,
+    "oneLiner": "You've tried AI tools but haven't built habits yet",
+    "description": "You've experimented with AI coding tools but use them sporadically. You see potential but haven't integrated them into your daily workflow.",
+    "nextSteps": [
+      "Commit to using AI for at least one task every day for a week",
+      "Learn about MCP (Model Context Protocol) and connect your first tool",
+      "Create a project context file (.cursorrules, CLAUDE.md, copilot-instructions.md) with your stack and conventions",
+      "Try asking AI to refactor or review your code, not just write new code"
+    ]
+  },
+  {
+    "level": 2,
+    "name": "Connected",
+    "minScore": 200,
+    "maxScore": 299,
+    "oneLiner": "You've connected tools but haven't built workflows yet",
+    "description": "You have some tool connections and use AI regularly, but your usage is still reactive; you reach for it when stuck rather than proactively integrating it.",
+    "nextSteps": [
+      "Set up 3+ MCP connections (filesystem, GitHub, database)",
+      "Create a project rules file (.cursorrules, CLAUDE.md, etc.) with your stack and conventions",
+      "Try running your first headless agent command",
+      "Build a custom slash command for a task you repeat often"
+    ]
+  },
+  {
+    "level": 3,
+    "name": "Structured",
+    "minScore": 300,
+    "maxScore": 399,
+    "oneLiner": "You have structure but your AI doesn't learn from itself yet",
+    "description": "You've set up context files and some tooling, but your system doesn't compound. Each session still starts relatively fresh.",
+    "nextSteps": [
+      "Set up persistent memory that carries learnings across sessions",
+      "Create custom skills for your most common workflows",
+      "Implement a pre-commit hook that uses AI for code review",
+      "Try running an agent in a CI/CD pipeline"
+    ]
+  },
+  {
+    "level": 4,
+    "name": "Compounding",
+    "minScore": 400,
+    "maxScore": 499,
+    "oneLiner": "Your AI learns and improves over time",
+    "description": "You have memory, custom skills, and feedback loops. Your AI system gets better the more you use it. You're ahead of most engineers.",
+    "nextSteps": [
+      "Set up hooks for quality gates (pre-task validation, post-task review)",
+      "Experiment with running agents headlessly for background tasks",
+      "Try using different models for different task types",
+      "Build an automated workflow that chains multiple agent actions"
+    ]
+  },
+  {
+    "level": 5,
+    "name": "Automated",
+    "minScore": 500,
+    "maxScore": 599,
+    "oneLiner": "You've automated parts of your workflow with agents",
+    "description": "Agents run parts of your pipeline without intervention. You've moved beyond interactive use into true automation.",
+    "nextSteps": [
+      "Set up always-on agents for monitoring or review tasks",
+      "Build multi-agent workflows where agents hand off to each other",
+      "Create a routing system that assigns tasks to specialized agents",
+      "Implement quality review agents that validate other agents' work"
+    ]
+  },
+  {
+    "level": 6,
+    "name": "Multi-Agent",
+    "minScore": 600,
+    "maxScore": 699,
+    "oneLiner": "You orchestrate multiple specialized agents",
+    "description": "You use different agents and models for different domains. Your system has specialization, not one agent doing everything.",
+    "nextSteps": [
+      "Build an orchestrator that routes work to the right agent automatically",
+      "Implement agent-to-agent communication and handoffs",
+      "Create background agents that monitor and act on schedules",
+      "Design your agent system architecture formally"
+    ]
+  },
+  {
+    "level": 7,
+    "name": "Orchestrated",
+    "minScore": 700,
+    "maxScore": 799,
+    "oneLiner": "You have a coordinated system of agents working together",
+    "description": "Your agents communicate, hand off work, and operate as a system. You're in rare company. Less than 5% of engineers operate at this level.",
+    "nextSteps": [
+      "Add autonomous decision-making to your orchestrator",
+      "Implement parallel agent execution for independent tasks",
+      "Build observability into your agent system (logs, metrics, traces)",
+      "Create self-healing workflows that recover from agent failures"
+    ]
+  },
+  {
+    "level": 8,
+    "name": "Autonomous",
+    "minScore": 800,
+    "maxScore": 849,
+    "oneLiner": "Your agent system operates with minimal human intervention",
+    "description": "You have a near-autonomous engineering system. Agents plan, execute, review, and deploy with human oversight only at critical decision points.",
+    "nextSteps": [
+      "Push toward full autonomy with human-in-the-loop only for approvals",
+      "Build swarm capabilities, agents that spawn sub-agents as needed",
+      "Implement cross-project agent coordination",
+      "Share your architecture. You're at the frontier"
+    ]
+  },
+  {
+    "level": 9,
+    "name": "Frontier",
+    "minScore": 850,
+    "maxScore": 900,
+    "oneLiner": "You're at the absolute frontier of agentic engineering",
+    "description": "You have a fully orchestrated, autonomous agent swarm. You're not just using AI, you've built an AI engineering organization. You're defining what the future of software development looks like.",
+    "nextSteps": [
+      "You're pioneering. Document and share what you've built",
+      "Mentor others on building agent systems",
+      "Contribute to the open-source agentic tooling ecosystem",
+      "Push the boundaries. What's next after orchestration?"
+    ]
+  }
+]

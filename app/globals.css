@@ -1,0 +1,211 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg: #1a1a1a;
+  --color-text: #ffffff;
+  --color-muted: #999999;
+  --color-accent: #ff0066;
+  --color-border: #ffffff;
+  --color-link: #ff6b6b;
+  --color-link-hover: #ff8787;
+  --color-card-hover: rgba(255, 255, 255, 0.02);
+  --color-card-border: #8b0000;
+  --color-surface: rgba(255, 255, 255, 0.05);
+  --color-surface-hover: rgba(255, 255, 255, 0.1);
+  --color-footer-border: #333333;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Article body styles */
+.article-body {
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.article-body p {
+  margin-bottom: 24px;
+  text-align: justify;
+}
+
+.article-body h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 48px 0 24px;
+  line-height: 1.3;
+  scroll-margin-top: 100px;
+}
+
+.article-body h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 36px 0 16px;
+  line-height: 1.3;
+}
+
+.article-body h4 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 24px 0 12px;
+  line-height: 1.3;
+}
+
+.article-body .highlight {
+  border-left: 2px solid #ff0066;
+  padding-left: 24px;
+  margin: 32px 0;
+  font-style: italic;
+  color: #ffffff;
+}
+
+.article-body hr {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin: 40px 0;
+}
+
+.article-body ul,
+.article-body ol {
+  margin: 16px 0 24px 24px;
+  list-style: disc;
+}
+
+.article-body ol {
+  list-style: decimal;
+}
+
+.article-body li {
+  margin-bottom: 8px;
+  line-height: 1.7;
+}
+
+.article-body code {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  font-size: 0.9em;
+}
+
+.article-body pre {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.article-body pre code {
+  background: none;
+  padding: 0;
+}
+
+.article-body a {
+  color: #ff6b6b;
+  font-weight: 600;
+}
+
+.article-body a:hover {
+  color: #ff8787;
+  text-decoration: underline;
+}
+
+.article-body strong {
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.article-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 24px 0;
+  font-size: 0.95rem;
+}
+
+.article-body thead {
+  border-bottom: 2px solid #ff0066;
+}
+
+.article-body th {
+  text-align: left;
+  padding: 12px 16px;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.article-body td {
+  padding: 12px 16px;
+  color: #ccc;
+  border-bottom: 1px solid #333;
+}
+
+.article-body tbody tr:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+@media (max-width: 768px) {
+  .article-body table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .article-body th,
+  .article-body td {
+    padding: 10px 12px;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+}
+
+/* Sticky table of contents */
+.sticky-toc {
+  position: sticky;
+  top: 100px;
+}
+
+@media (max-width: 768px) {
+  .article-body {
+    font-size: 1rem;
+  }
+
+  .article-body h2 {
+    font-size: 1.75rem;
+    margin: 36px 0 20px;
+  }
+
+  .article-body h3 {
+    font-size: 1.35rem;
+    margin: 28px 0 14px;
+  }
+
+  .article-body p {
+    margin-bottom: 20px;
+  }
+
+  .article-body pre {
+    padding: 16px;
+    font-size: 0.85rem;
+  }
+}

@@ -1,0 +1,189 @@
+[
+  {
+    "slug": "agentic-skill-auditor",
+    "title": "Agentic Skill Auditor: Find Out Exactly Where You Stand",
+    "description": "An open-source AI agent skill that scans your machine and project for agentic engineering maturity. 9 categories, 0-900 points, 10 levels. Download it and audit yourself.",
+    "category": "AI",
+    "date": "March 2026",
+    "datetime": "2026-03-19",
+    "time": "5 min",
+    "number": "017",
+    "published": true
+  },
+  {
+    "slug": "10-levels-of-agentic-engineering",
+    "title": "The 10 Levels of Agentic Engineering: Where Are You?",
+    "description": "A unified framework for measuring your AI agent maturity, from terminal tourist to swarm architect. Find out where you stand on the 0-900 scale.",
+    "category": "AI",
+    "date": "March 2026",
+    "datetime": "2026-03-14",
+    "time": "8 min",
+    "number": "016",
+    "published": true
+  },
+  {
+    "slug": "prompt-engineering-is-dead",
+    "title": "Prompt Engineering is Dead, Long Live Context Engineering",
+    "description": "Why 'You are a senior developer...' prompts are becoming irrelevant, and what's replacing them. The shift from prompt crafting to context design.",
+    "category": "AI",
+    "date": "March 2026",
+    "datetime": "2026-03-14",
+    "time": "7 min",
+    "number": "015",
+    "published": true
+  },
+  {
+    "slug": "ai-models-and-pricing-2026",
+    "title": "Understanding AI Models and Pricing: A Developer's Cost Guide (2026)",
+    "description": "Every major model compared by role, cost tier, and use case. Plus the routing pattern that cuts costs by 65%.",
+    "category": "AI",
+    "date": "March 2026",
+    "datetime": "2026-03-14",
+    "time": "6 min",
+    "number": "014",
+    "published": true
+  },
+  {
+    "slug": "agentic-setup-for-claude",
+    "title": "Agentic Setup for Claude: Context, Skills, and Tools",
+    "description": "A practical guide to setting up Claude Code with CLAUDE.md, custom skills, and MCP servers.",
+    "category": "AI",
+    "date": "March 2026",
+    "datetime": "2026-03-14",
+    "time": "6 min",
+    "number": "013",
+    "published": true
+  },
+  {
+    "slug": "agentic-setup-for-copilot",
+    "title": "Agentic Setup for GitHub Copilot: Context, Skills, and Tools",
+    "description": "The same three-layer framework applied to GitHub Copilot's ecosystem. Context, skills, and tools compared to Claude Code.",
+    "category": "AI",
+    "date": "March 2026",
+    "datetime": "2026-03-14",
+    "time": "5 min",
+    "number": "012",
+    "published": true
+  },
+  {
+    "slug": "agentic-setup-for-cursor",
+    "title": "Agentic Setup for Cursor: Context, Skills, and Tools",
+    "description": "Cursor-specific configuration for context engineering with .cursorrules, plan mode, and multi-agent.",
+    "category": "AI",
+    "date": "March 2026",
+    "datetime": "2026-03-14",
+    "time": "5 min",
+    "number": "011",
+    "published": true
+  },
+  {
+    "slug": "ai-self-learning-compounding-loop",
+    "title": "Self-Learning AI: The Compounding Loop That Changes Everything",
+    "description": "Plan, Delegate, Assess, Codify. How AI agents improve with every session through structured feedback.",
+    "category": "AI",
+    "date": "March 2026",
+    "datetime": "2026-03-14",
+    "time": "7 min",
+    "number": "010",
+    "published": true
+  },
+  {
+    "slug": "hooks-and-loops-automation-glue",
+    "title": "Hooks and Loops: The Automation Glue for AI Agents",
+    "description": "PreSession, PostTask, PostToolUse, PostApproval: how hooks make everything automatic.",
+    "category": "AI",
+    "date": "March 2026",
+    "datetime": "2026-03-14",
+    "time": "6 min",
+    "number": "009",
+    "published": true
+  },
+  {
+    "slug": "orchestration-patterns-ai-agents",
+    "title": "Orchestration Patterns for AI Agents: From Solo to Swarm",
+    "description": "Sequential, parallel, multi-model, feedback loops. Plus the reviewer rule and Gas Town.",
+    "category": "AI",
+    "date": "March 2026",
+    "datetime": "2026-03-14",
+    "time": "7 min",
+    "number": "008",
+    "published": true
+  },
+  {
+    "slug": "mcp-connections-guide",
+    "title": "MCP Connections: Connecting Your AI Agent to Everything",
+    "description": "The Model Context Protocol explained: what it is, how to set it up, and why it is the USB-C for AI.",
+    "category": "AI",
+    "date": "March 2026",
+    "datetime": "2026-03-14",
+    "time": "6 min",
+    "number": "007",
+    "published": true
+  },
+  {
+    "slug": "improving-your-workflow-with-ai",
+    "title": "Improving Your Workflow with AI: The Personal Framework",
+    "description": "Don't chase tools. Analyse YOUR workflow. Map AI into YOUR process. Build from there.",
+    "category": "AI",
+    "date": "March 2026",
+    "datetime": "2026-03-14",
+    "time": "6 min",
+    "number": "006",
+    "published": true
+  },
+  {
+    "slug": "back-to-waterfall-requirements",
+    "title": "Back to Waterfall: Why Old-School Requirements Matter More Than Ever",
+    "description": "Happy path, error path, personas, edge cases. What agile skipped and AI needs.",
+    "category": "AI",
+    "date": "March 2026",
+    "datetime": "2026-03-14",
+    "time": "6 min",
+    "number": "005",
+    "published": true
+  },
+  {
+    "slug": "spec-driven-development-ai",
+    "title": "Spec-Driven Development: Why AI Needs Better Requirements Than Humans",
+    "description": "How to write specs that AI agents can execute precisely. The planner agent workflow.",
+    "category": "AI",
+    "date": "March 2026",
+    "datetime": "2026-03-14",
+    "time": "6 min",
+    "number": "004",
+    "published": true
+  },
+  {
+    "slug": "developers-rights",
+    "title": "The Software Developer's Rights in an Agile Team",
+    "description": "The right to say \"this is not ready\", one of the most important rights a developer has, yet the one that has lost its impact the most, especially when faced with unfinished requirements, unclear product requirement and intense management pressure",
+    "category": "LEADERSHIP",
+    "date": "December 2025",
+    "datetime": "2025-12-01",
+    "time": "8 min",
+    "number": "003",
+    "published": true
+  },
+  {
+    "slug": "mobile-passkey-overview",
+    "title": "Passkey: The Next Generation of Mobile User Authentication",
+    "description": "Complete technical guide to passkeys, OPAQUE protocol, and cryptographic authentication. Learn WebAuthn, FIDO2 implementation, authentication lifecycle, and security best practices for iOS and Android.",
+    "category": "SECURITY",
+    "date": "November 2025",
+    "datetime": "2025-11-15",
+    "time": "10 min",
+    "number": "002",
+    "published": true
+  },
+  {
+    "slug": "1500-minutes",
+    "title": "What 1,500 minutes of Mentoring This Year taught me about the future of engineering",
+    "description": "After nearly 1,500 minutes of mentoring engineers at every level, I finally understand what separates great engineers from those who just write code.",
+    "category": "MENTORSHIP",
+    "date": "November 2025",
+    "datetime": "2025-11-01",
+    "time": "7 min",
+    "number": "001",
+    "published": true
+  }
+]
